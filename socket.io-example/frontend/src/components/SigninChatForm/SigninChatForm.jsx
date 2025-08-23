@@ -3,9 +3,7 @@ import {useState} from "react";
 import styles from "./signin-chat-form.module.css";
 
 const SigninChatForm = ({onSubmit}) => {
-    const [state, setState] = useState({
-        name: ""
-    });
+    const [state, setState] = useState({name: ""});
 
     const handleChange = ({target}) => {
         const {name, value} = target;
